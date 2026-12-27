@@ -1,0 +1,24 @@
+OSIS-LAB — Evidencias protegidas (TCP/UDP/SSH)
+
+Contenido:
+- 01–03: análisis de TCP (SYN, SYN/ACK, ACK, FIN/ACK y RST).
+- 04–07: envío, recepción y análisis de un datagrama UDP.
+- 08: comparación TCP vs UDP.
+- 09: servicios y sockets en escucha.
+- 10–18: evidencias de autenticación y servicio SSH, ya redactadas en los archivos de origen.
+
+Protección aplicada:
+- Se ocultaron direcciones IP/MAC visibles y datos de identidad del host/usuario en las capturas 01–09.
+- Las capturas 10–18 se conservaron porque ya contienen barras de redacción.
+- Los datos técnicos útiles (puertos, flags, protocolos, estados y payload de prueba) se mantienen cuando fue posible.
+
+Precauciones:
+- La redacción visual no sustituye la revisión de los archivos PCAPNG originales.
+- No publiques los PCAPNG originales si contienen direcciones, MAC, huellas SSH, nombres de usuario o metadatos del laboratorio.
+- Conserva originales y copias protegidas por separado.
+
+Nota técnica:
+- Un SYN, SYN/ACK y ACK evidencian el establecimiento TCP.
+- FIN/ACK participa en un cierre ordenado; RST indica reinicio/terminación abrupta.
+- El datagrama UDP a puerto 5000 y su recepción en Ubuntu demuestran entrega del mensaje de prueba en este laboratorio.
+- El banner SSH identifica el servicio, pero no demuestra por sí solo autenticación exitosa.

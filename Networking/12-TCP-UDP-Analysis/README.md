@@ -1,4 +1,4 @@
-# TCP/UDP Traffic Analysis — OSIS-LAB
+﻿# TCP/UDP Traffic Analysis â€” OSIS-LAB
 
 ## 1. Overview
 
@@ -143,7 +143,7 @@ ssh eddy-madrid@10.10.10.30
 - Observed host-key verification.
 - Examined failed and successful authentication attempts.
 
-## 7. Security Analysis — SOC Perspective
+## 7. Security Analysis â€” SOC Perspective
 
 The laboratory provided visibility into network and authentication events that can be relevant to defensive monitoring.
 
@@ -167,24 +167,29 @@ These are potential investigation mappings, not confirmation that an attack occu
 
 ## 8. Evidence and Deliverables
 
-### Evidence
+Packet Captures
 
-The `Evidence/` directory contains:
+The Evidence/ directory contains the sanitized public packet captures:
 
-- `05-TCP-SSH-Analysis.pcapng`
-- `05-UDP-Datagram-Analysis.pcapng`
+05-TCP-SSH-Analysis-PUBLIC.pcapng
 
-### Screenshots
+05-UDP-Datagram-Analysis-PUBLIC.pcapng
 
-The `Screenshots/` directory contains 18 numbered images documenting the practical exercises.
+Sanitization note: The public PCAPNG files were sanitized before publication. Identifying metadata and original network identifiers were removed or replaced to protect the laboratory environment. Consequently, packet-level IP and MAC addresses may differ from the original laboratory configuration documented in this README.
 
-### Technical Report
+The UDP test payload was also modified during sanitization. Therefore, its contents may differ from the original message transmitted during the practical exercise.
 
-The `Reports/` directory contains:
+Screenshots
 
-- `05-TCP-UDP-Technical-Report.md`
+The Screenshots/ directory contains 18 numbered WEBP images documenting the practical exercises, from TCP connection analysis to SSH authentication verification.
 
-This report documents the environment, methodology, results, observations, and security recommendations.
+Technical Report
+
+The Reports/ directory contains:
+
+05-TCP-UDP-Technical-Report.md
+
+This report documents the laboratory environment, methodology, results, observations, and security recommendations.
 
 ## 9. Conclusion
 
